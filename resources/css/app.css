@@ -1,0 +1,17 @@
+@layer base {
+    :root {
+        --color-primary: #0D2D1E;
+        --color-accent: #E7EFDA;
+        --color-light: #FFFFFF;
+        --color-success: #4CAF50;
+        --color-warning: #FFC107;
+        --color-danger: #F44336;
+    }
+}
+
+body {
+    background-color: #f8faf5;
+}
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
